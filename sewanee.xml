@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>The Sewanee Review — Articles</title>
+    <link>https://thesewaneereview.com/the-magazine</link>
+    <description>Current issue articles and blog posts from The Sewanee Review.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 20 Dec 2026 19:35:57 +0000</lastBuildDate>
+    <item>
+      <title>This is a List — Hannah Pittard</title>
+      <link>https://thesewaneereview.com/articles/list</link>
+      <description>Craft Lecture from VOL. CXXXIV / NO. 4 * FALL 2026 by Hannah Pittard.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/list</guid>
+      <category>Craft Lecture</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Putting Down Roots — Geoff Watt</title>
+      <link>https://thesewaneereview.com/articles/putting-down-roots</link>
+      <description>Nonfiction from VOL. CXXXIV / NO. 4 * FALL 2026 by Geoff Watt.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/putting-down-roots</guid>
+      <category>Nonfiction</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Living and the Dead — Pamela Royston Macfie</title>
+      <link>https://thesewaneereview.com/articles/living-and-dead</link>
+      <description>Nonfiction from VOL. CXXXIV / NO. 4 * FALL 2026 by Pamela Royston Macfie.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/living-and-dead</guid>
+      <category>Nonfiction</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>In the Highlands — Anthony Varallo</title>
+      <link>https://thesewaneereview.com/articles/highlands</link>
+      <description>Fiction from VOL. CXXXIV / NO. 4 * FALL 2026 by Anthony Varallo.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/highlands</guid>
+      <category>Fiction</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Phantom Castle — Drew Cohen</title>
+      <link>https://thesewaneereview.com/articles/phantom-castle</link>
+      <description>Fiction from VOL. CXXXIV / NO. 4 * FALL 2026 by Drew Cohen.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/phantom-castle</guid>
+      <category>Fiction</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Underfoot — Samantha Burns</title>
+      <link>https://thesewaneereview.com/articles/underfoot</link>
+      <description>Fiction from VOL. CXXXIV / NO. 4 * FALL 2026 by Samantha Burns.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/underfoot</guid>
+      <category>Fiction</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quartet — Shannon Bowring</title>
+      <link>https://thesewaneereview.com/articles/quartet</link>
+      <description>Fiction from VOL. CXXXIV / NO. 4 * FALL 2026 by Shannon Bowring.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/quartet</guid>
+      <category>Fiction</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chicago Boys — Felipe Bomeny</title>
+      <link>https://thesewaneereview.com/articles/chicago-boys</link>
+      <description>Fiction from VOL. CXXXIV / NO. 4 * FALL 2026 by Felipe Bomeny.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/chicago-boys</guid>
+      <category>Fiction</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>From “Somewhere in the Branches” — Margaret Reges</title>
+      <link>https://thesewaneereview.com/articles/somewhere-branches</link>
+      <description>Poetry from VOL. CXXXIV / NO. 4 * FALL 2026 by Margaret Reges.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/somewhere-branches</guid>
+      <category>Poetry</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Waves — Carl Phillips</title>
+      <link>https://thesewaneereview.com/articles/waves</link>
+      <description>Poetry from VOL. CXXXIV / NO. 4 * FALL 2026 by Carl Phillips.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/waves</guid>
+      <category>Poetry</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Colder At Sea — Carl Phillips</title>
+      <link>https://thesewaneereview.com/articles/colder-sea</link>
+      <description>Poetry from VOL. CXXXIV / NO. 4 * FALL 2026 by Carl Phillips.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/colder-sea</guid>
+      <category>Poetry</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Protection — Carl Phillips</title>
+      <link>https://thesewaneereview.com/articles/protection</link>
+      <description>Poetry from VOL. CXXXIV / NO. 4 * FALL 2026 by Carl Phillips.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/protection</guid>
+      <category>Poetry</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>The King, His Troops — Carl Phillips</title>
+      <link>https://thesewaneereview.com/articles/king-his-troops</link>
+      <description>Poetry from VOL. CXXXIV / NO. 4 * FALL 2026 by Carl Phillips.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/king-his-troops</guid>
+      <category>Poetry</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sonnet (Lips Wet With Sky) — Major Jackson</title>
+      <link>https://thesewaneereview.com/articles/sonnet-lips-wet-sky</link>
+      <description>Poetry from VOL. CXXXIV / NO. 4 * FALL 2026 by Major Jackson.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/sonnet-lips-wet-sky</guid>
+      <category>Poetry</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Among The Living — Major Jackson</title>
+      <link>https://thesewaneereview.com/articles/among-living</link>
+      <description>Poetry from VOL. CXXXIV / NO. 4 * FALL 2026 by Major Jackson.&lt;br&gt;&lt;img src='https://thesewaneereview.com/storage/app/uploads/public/6af/f36/751/6aff3675179ac188807837.png'/&gt;</description>
+      <guid isPermaLink="false">https://thesewaneereview.com/articles/among-living</guid>
+      <category>Poetry</category>
+      <pubDate>Sun, 20 Dec 2026 19:36:07 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
