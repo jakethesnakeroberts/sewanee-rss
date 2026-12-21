@@ -1,0 +1,12 @@
+#!/bin/bash
+set -e
+cd /home/steve/sewanee-rss
+source venv/bin/activate
+python generate_feed.py
+python generate_georgia.py
+
+if [ -n "$(git status --porcelain *.xml)" ]; then
+  git add sewanee.xml georgia.xml
+  git commit -m "Update feeds $(date +'%Y-%m-%d')"
+  git push origin main
+fi
