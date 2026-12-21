@@ -5,6 +5,33 @@ from feedgen.feed import FeedGenerator
 from datetime import datetime, timezone
 
 BASE_URL = "https://thesewaneereview.com"
+HEADERS = {"User-Agent": "Mozilla/5.0"}
+
+def fetch_article_snippet(url):
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=15)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+
+        # 1. Try Open Graph / meta description first
+        og_desc = soup.select_one('meta[property="og:description"]')
+        meta_desc = soup.select_one('meta[name="description"]')
+        if og_desc and og_desc.get("content", "").strip():
+            return og_desc["content"].strip()
+        if meta_desc and meta_desc.get("content", "").strip():
+            return meta_desc["content"].strip()
+
+        # 2. Fallback: first real paragraph inside the article/main body
+        container = soup.select_one("article") or soup.select_one("main") or soup.body
+        if container:
+            for p in container.select("p"):
+                text = " ".join(p.get_text(" ", strip=True).split())
+                if len(text) >= 40:
+                    return text[:350] + ("…" if len(text) > 350 else "")
+        return ""
+    except Exception as e:
+        print(f"Snippet warning for {url}: {e}")
+        return ""
 
 def get_magazine_articles():
     articles = []
@@ -34,16 +61,29 @@ def get_magazine_articles():
                     "link": href,
                     "category": category,
                     "author": author,
-                    "description": f"{category} from {issue_label} by {author}.<br><img src='{cover_img}'/>"
+                    "issue_label": issue_label,
+                    "cover_img": cover_img,
                 })
         browser.close()
+
+    # Fetch snippets for each article outside Playwright (much faster)
+    for item in articles:
+        snippet = fetch_article_snippet(item["link"])
+        desc = f"<p><strong>{item['category']}</strong> from {item['issue_label']} by {item['author']}.</p>"
+        if snippet:
+            desc += f"<p>{snippet}</p>"
+        if item["cover_img"]:
+            desc += f"<p><img src='{item['cover_img']}'/></p>"
+        item["description"] = desc
+
     return articles
 
 def get_blog_posts():
     articles = []
     try:
-        r = requests.get(f"{BASE_URL}/blog", timeout=15)
+        r = requests.get(f"{BASE_URL}/blog", headers=HEADERS, timeout=15)
         soup = BeautifulSoup(r.text, "html.parser")
+        seen_blog = set()
         for a in soup.select("a[href*='/blog/']"):
             href = a.get("href", "")
             title = a.get_text(strip=True)
@@ -53,12 +93,19 @@ def get_blog_posts():
                 href = "https:" + href
             elif href.startswith("/"):
                 href = BASE_URL + href
+            if href in seen_blog:
+                continue
+            seen_blog.add(href)
+
+            snippet = fetch_article_snippet(href)
+            desc = f"<p>{snippet}</p>" if snippet else f"<p>{title}</p>"
+
             articles.append({
                 "title": f"[Blog] {title}",
                 "link": href,
                 "category": "Blog",
                 "author": "The Sewanee Review",
-                "description": title
+                "description": desc,
             })
     except Exception as e:
         print(f"Blog scrape warning: {e}")
