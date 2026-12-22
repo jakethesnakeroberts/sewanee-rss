@@ -8,9 +8,10 @@ python generate_kenyon.py
 python generate_wip.py
 python generate_sun.py
 python generate_glr.py
+python generate_democracy.py
 
 if [ -n "$(git status --porcelain *.xml)" ]; then
-  git add sewanee.xml georgia.xml kenyon.xml wip.xml sun.xml glr.xml
+  git add sewanee.xml georgia.xml kenyon.xml wip.xml sun.xml glr.xml democracy.xml
   git commit -m "Update feeds $(date +'%Y-%m-%d')"
   git push origin main
 fi
